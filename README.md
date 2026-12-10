@@ -143,9 +143,8 @@
 | الهاتف | 01558200078 |
 | البريد الإلكتروني | [info@devcoreone.com](mailto:info@devcoreone.com) |
 | الموقع الإلكتروني | [devcoreone.com](https://devcoreone.com) |
-| فيسبوك | [DevCore](https://facebook.com/devcore.agency) |
-| إنستجرام | [DevCore](https://www.instagram.com/devcore.agency) |
-
+| فيسبوك | [DevCore](https://facebook.com/devcore.software) |
+| إنستجرام | [DevCore](https://www.instagram.com/devcore.software) |
 داخل البرنامج، تجد أيقونة **الدعم الفني** (السماعة) أعلى الشاشة، وفيها بيانات التواصل وشروط الاستخدام وسياسة الخصوصية. وتتحدث هذه البيانات تلقائيا عند الاتصال بالإنترنت.
 
 ---
